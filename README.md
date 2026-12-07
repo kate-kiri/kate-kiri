@@ -1,5 +1,6 @@
 - 👋 Hi, I’m @kate-kiri
-- 👀 I’m interested in ... coding 
+- 👀 Data Analysis Enthusiast, into Excel ,Power BI, MySQLetc
+         Also into coding, python says it all.
 - 🌱 I’m currently learning ...python
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ... kirikate68@gmail.com
